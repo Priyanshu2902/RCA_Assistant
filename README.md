@@ -1,5 +1,6 @@
 # LLM-Augmented Knowledge Assistant for Data Center Incident RCA (prototype)
 Synthetic data only. Decision support; human validates everything.
+**Live demo:** https://rcaassistant-uqwocmtlwzzcr26exvyyeh.streamlit.app/
 
 ## Run
 pip install -r requirements.txt
